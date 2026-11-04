@@ -1,18 +1,19 @@
-## ¡Hola! 👋
+## Hi, I'm Nathaly 👋
 
-Soy **Nathaly Villenas**, **estudiante de 5to semestre en Ciencia de Datos** en la **Pontificia Universidad Católica del Ecuador**. Me apasiona el análisis de datos, la educación y la divulgación científica. Actualmente estoy enfocada en mejorar mis habilidades en gestión de datos, modelado predictivo y visualización.
+Final-year **Data Science Engineering** student at the **Pontificia Universidad Católica del Ecuador (PUCE)**, in Quito.
+I enjoy turning real-world problems into well-structured, tested code, and I'm growing toward full-stack software development.
 
-### 🧑‍💻 Habilidades Técnicas:
-- **Lenguajes de programación**: Python, R, Java
-- **Herramientas y frameworks**: R Studio, Microsoft Office (Word, Excel, PowerPoint)
-- **Especializaciones**:
-  - Limpieza y análisis de datos
-  - Modelado predictivo y análisis estadístico
-  - Visualización de datos para toma de decisiones
-- **Otros intereses**: Producción audiovisual, fotografía y voluntariado.
+### 🔭 What I'm working on
+- **[frog-presence-replication](https://github.com/NathalyVillenasC/frog-presence-replication)**: a reproducible Python pipeline replicating a published acoustic species-detection study, packaged with type hints and unit tests.
+- A systematic literature review on **Topological Data Analysis in machine learning for audio** (my undergraduate thesis).
+- Strengthening my skills in object-oriented design, testing and clean code.
 
-### 📚 Formación:
-- **Ingeniería en Ciencia de Datos** (2023 - Actualidad) | **Pontificia Universidad Católica del Ecuador**
-- **Nivel B2 de inglés** | **South American Language Center**
-- **Bachillerato General Unificado** (2022) | **Colegio Modelo Politécnico**
+### 🧰 Tech
+- **Languages:** Python, SQL, JavaScript, R, HTML/CSS
+- **Frameworks & tools:** React, pytest, Git/GitHub, pandas, scikit-learn, TensorFlow, Power BI
+- **Data:** PostgreSQL, SQL Server, data modeling, ETL and data quality
 
+### 🌱 Beyond code
+I've taught a 40-hour SQL course, tutor Data Science students, and co-authored a chapter of Ecuador's GEO-2023 State of the Environment Report. I also love science outreach and volunteering.
+
+📫 [LinkedIn](https://www.linkedin.com/in/nathaly-villenas-6a8278281) · nvillenascordova@gmail.com
